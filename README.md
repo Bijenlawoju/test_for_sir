@@ -8,3 +8,7 @@ The following are the three facts of Git:
 2. Git branches let developers work on different features or fixes independently without affecting the main codebase.
 
 3. Git stores snapshots of files instead of saving complete copies every time a change is made, making it efficient and fast.
+three random facts of git
+Born out of necessity in just two weeks
+The name is a British insult
+It is not an acronym
